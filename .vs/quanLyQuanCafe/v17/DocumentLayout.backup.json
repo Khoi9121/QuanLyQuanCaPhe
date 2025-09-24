@@ -1,0 +1,243 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanlyquancafe\\gui\\frm_dh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|solutionrelative:quanlyquancafe\\gui\\frm_dh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanlyquancafe\\gui\\frm_dh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|solutionrelative:quanlyquancafe\\gui\\frm_dh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanlyquancafe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|solutionrelative:quanlyquancafe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|c:\\users\\khoi\\onedrive\\m\u00E1y t\u00EDnh\\doan\\quanlyquancafe\\quanlyquancafe\\gui\\frm_nhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|solutionrelative:quanlyquancafe\\gui\\frm_nhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanlyquancafe\\gui\\frm_qltk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|solutionrelative:quanlyquancafe\\gui\\frm_qltk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanlyquancafe\\gui\\frm_admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|solutionrelative:quanlyquancafe\\gui\\frm_admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanlyquancafe\\dal\\khachhangdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|solutionrelative:quanlyquancafe\\dal\\khachhangdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanlyquancafe\\dal\\hoadondal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|solutionrelative:quanlyquancafe\\dal\\hoadondal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanlyquancafe\\dal\\doanhthu_dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|solutionrelative:quanlyquancafe\\dal\\doanhthu_dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanlyquancafe\\bll\\hoadonbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|solutionrelative:quanlyquancafe\\bll\\hoadonbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanlyquancafe\\gui\\frm_admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|solutionrelative:quanlyquancafe\\gui\\frm_admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanlyquancafe\\dal\\nhanviendal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|solutionrelative:quanlyquancafe\\dal\\nhanviendal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanlyquancafe\\gui\\frm_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|solutionrelative:quanlyquancafe\\gui\\frm_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanlyquancafe\\gui\\frm_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{456FB1F5-8287-4CEA-8382-402BEBAB6CAA}|quanLyQuanCafe\\quanLyQuanCafe.csproj|solutionrelative:quanlyquancafe\\gui\\frm_doanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frm_NhapHang.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\GUI\\frm_NhapHang.cs",
+              "RelativeDocumentMoniker": "quanLyQuanCafe\\GUI\\frm_NhapHang.cs",
+              "ToolTip": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\GUI\\frm_NhapHang.cs [Design]",
+              "RelativeToolTip": "quanLyQuanCafe\\GUI\\frm_NhapHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T16:27:32.385Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HoaDonDAL.cs",
+              "DocumentMoniker": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\DAL\\HoaDonDAL.cs",
+              "RelativeDocumentMoniker": "quanLyQuanCafe\\DAL\\HoaDonDAL.cs",
+              "ToolTip": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\DAL\\HoaDonDAL.cs",
+              "RelativeToolTip": "quanLyQuanCafe\\DAL\\HoaDonDAL.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAAAGIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T15:16:29.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frm_DH.cs",
+              "DocumentMoniker": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\GUI\\frm_DH.cs",
+              "RelativeDocumentMoniker": "quanLyQuanCafe\\GUI\\frm_DH.cs",
+              "ToolTip": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\GUI\\frm_DH.cs",
+              "RelativeToolTip": "quanLyQuanCafe\\GUI\\frm_DH.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAowG0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T15:14:04.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frm_DH.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\GUI\\frm_DH.cs",
+              "RelativeDocumentMoniker": "quanLyQuanCafe\\GUI\\frm_DH.cs",
+              "ToolTip": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\GUI\\frm_DH.cs [Design]",
+              "RelativeToolTip": "quanLyQuanCafe\\GUI\\frm_DH.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T15:13:38.94Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NhanVienDAL.cs",
+              "DocumentMoniker": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\DAL\\NhanVienDAL.cs",
+              "RelativeDocumentMoniker": "quanLyQuanCafe\\DAL\\NhanVienDAL.cs",
+              "ToolTip": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\DAL\\NhanVienDAL.cs",
+              "RelativeToolTip": "quanLyQuanCafe\\DAL\\NhanVienDAL.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwBMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:33:43.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "KhachHangDAL.cs",
+              "DocumentMoniker": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\DAL\\KhachHangDAL.cs",
+              "RelativeDocumentMoniker": "quanLyQuanCafe\\DAL\\KhachHangDAL.cs",
+              "ToolTip": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\DAL\\KhachHangDAL.cs",
+              "RelativeToolTip": "quanLyQuanCafe\\DAL\\KhachHangDAL.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:53:23.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DoanhThu_DAL.cs",
+              "DocumentMoniker": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\DAL\\DoanhThu_DAL.cs",
+              "RelativeDocumentMoniker": "quanLyQuanCafe\\DAL\\DoanhThu_DAL.cs",
+              "ToolTip": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\DAL\\DoanhThu_DAL.cs",
+              "RelativeToolTip": "quanLyQuanCafe\\DAL\\DoanhThu_DAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:52:12.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\Program.cs",
+              "RelativeDocumentMoniker": "quanLyQuanCafe\\Program.cs",
+              "ToolTip": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\Program.cs",
+              "RelativeToolTip": "quanLyQuanCafe\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:42:29.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frm_QLTK.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\GUI\\frm_QLTK.cs",
+              "RelativeDocumentMoniker": "quanLyQuanCafe\\GUI\\frm_QLTK.cs",
+              "ToolTip": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\GUI\\frm_QLTK.cs [Design]",
+              "RelativeToolTip": "quanLyQuanCafe\\GUI\\frm_QLTK.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T16:16:27.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frm_Admin.cs",
+              "DocumentMoniker": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\GUI\\frm_Admin.cs",
+              "RelativeDocumentMoniker": "quanLyQuanCafe\\GUI\\frm_Admin.cs",
+              "ToolTip": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\GUI\\frm_Admin.cs",
+              "RelativeToolTip": "quanLyQuanCafe\\GUI\\frm_Admin.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADgvxYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:44:59.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frm_Admin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\GUI\\frm_Admin.cs",
+              "RelativeDocumentMoniker": "quanLyQuanCafe\\GUI\\frm_Admin.cs",
+              "ToolTip": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\GUI\\frm_Admin.cs [Design]",
+              "RelativeToolTip": "quanLyQuanCafe\\GUI\\frm_Admin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:44:17.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HoaDonBLL.cs",
+              "DocumentMoniker": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\BLL\\HoaDonBLL.cs",
+              "RelativeDocumentMoniker": "quanLyQuanCafe\\BLL\\HoaDonBLL.cs",
+              "ToolTip": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\BLL\\HoaDonBLL.cs",
+              "RelativeToolTip": "quanLyQuanCafe\\BLL\\HoaDonBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T15:17:15.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frm_DoanhThu.cs",
+              "DocumentMoniker": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\GUI\\frm_DoanhThu.cs",
+              "RelativeDocumentMoniker": "quanLyQuanCafe\\GUI\\frm_DoanhThu.cs",
+              "ToolTip": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\GUI\\frm_DoanhThu.cs",
+              "RelativeToolTip": "quanLyQuanCafe\\GUI\\frm_DoanhThu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:38:36.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frm_DoanhThu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\GUI\\frm_DoanhThu.cs",
+              "RelativeDocumentMoniker": "quanLyQuanCafe\\GUI\\frm_DoanhThu.cs",
+              "ToolTip": "C:\\Users\\KHOI\\OneDrive\\M\u00E1y t\u00EDnh\\DOAN\\quanLyQuanCafe\\quanLyQuanCafe\\GUI\\frm_DoanhThu.cs [Design]",
+              "RelativeToolTip": "quanLyQuanCafe\\GUI\\frm_DoanhThu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:38:23.866Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
